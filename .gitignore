@@ -1,0 +1,12 @@
+# 🔑 Clés et certificats : ne jamais publier
+*.key
+*.crt
+*.pem
+
+# 🔐 Mots de passe et variables secrètes
+.env
+
+# 🗑️ Fichiers temporaires
+*.log
+*.swp
+*~
